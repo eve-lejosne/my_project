@@ -1,0 +1,42 @@
+/* 1. Importation des polices */
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* 2. Importation des composants */
+@import url("components/container.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+
+/* 3. Style général */
+body {
+  font-family: 'Lora', serif;
+  font-size: 19px;
+  color: #4338ca; /* Un noir*/
+  margin: 0px;
+  line-height: 1.8;
+  background-color: #ffffff;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+  color: #7c2d12; /* Un marron chaud pour les titres */
+}
+
+/* Utilitaires */
+.text-center { text-align: center; }
+.padding-80 { padding: 80px 0; }
+.bg-blue-light { 
+  /* Dégradé de fond pastel pour les sections */
+  background: linear-gradient(180deg, #ffffff 0%, #fff7ed 100%); 
+}
+
+.title-underlined::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 4px;
+  background: #fb923c; /* Orange pastel pour le soulignement */
+  margin: 20px auto;
+  border-radius: 10px;
+}
